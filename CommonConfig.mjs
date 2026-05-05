@@ -476,8 +476,12 @@ const CommonConfig = {
             "any",
             {startLines: 1},
         ],
+        "jsdoc/ts-method-signature-style": ["warn"],
+        "jsdoc/ts-no-empty-object-type": ["warn"],
+        "jsdoc/ts-no-unnecessary-template-expression": ["warn"],
+        "jsdoc/ts-prefer-function-type": ["warn"],
         "jsdoc/type-formatting": ["warn"],
-        "jsdoc/valid-types": ["warn"]
+        "jsdoc/valid-types": ["warn"],
     },
     settings: {
         jsdoc: {

@@ -47,6 +47,10 @@ const TsConfigArray = [
             "jsdoc/require-throws-type": ["off"],
             "jsdoc/require-yields-type": ["off"],
             "jsdoc/type-formatting": ["off"],
+            "jsdoc/ts-method-signature-style": ["off"],
+            "jsdoc/ts-no-empty-object-type": ["off"],
+            "jsdoc/ts-no-unnecessary-template-expression": ["off"],
+            "jsdoc/ts-prefer-function-type": ["off"],
 
             "no-restricted-syntax": ["off"],
             "no-shadow": ["off"],
