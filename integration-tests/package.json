@@ -1,0 +1,19 @@
+{
+  "name": "eslint-config-yscope-integration-tests",
+  "private": true,
+  "workspaces": [
+    "clp/components/webui/common",
+    "clp/components/webui/client",
+    "clp/components/webui/server",
+    "yscope-log-viewer",
+    "clp-ffi-js"
+  ],
+  "overrides": {
+    "eslint-config-yscope": "file:../.."
+  },
+  "scripts": {},
+  "packageManager": "npm@10.9.7",
+  "devDependencies": {
+    "turbo": "^2.9.9"
+  }
+}

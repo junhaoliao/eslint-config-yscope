@@ -1,0 +1,9 @@
+[submodule "integration-tests/clp"]
+	path = integration-tests/clp
+	url = https://github.com/y-scope/clp.git
+[submodule "integration-tests/yscope-log-viewer"]
+	path = integration-tests/yscope-log-viewer
+	url = https://github.com/y-scope/yscope-log-viewer.git
+[submodule "integration-tests/clp-ffi-js"]
+	path = integration-tests/clp-ffi-js
+	url = https://github.com/y-scope/clp-ffi-js.git
